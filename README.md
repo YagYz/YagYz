@@ -12,6 +12,9 @@
   </p>
 
   <p>
+    <a href="https://www.yagizpesker.com" target="_blank">
+      <img src="https://img.shields.io/badge/yagizpesker.com-E0795A?style=flat-square&logo=googlechrome&logoColor=white" alt="Personal Website" />
+    </a>
     <a href="https://www.linkedin.com/in/ya%C4%9F%C4%B1z-ismail-pe%C5%9Fker-a3534b338/" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
@@ -21,8 +24,8 @@
     <a href="mailto:pesker.yagiz@3arti1.com">
       <img src="https://img.shields.io/badge/Work-pesker.yagiz%403arti1.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Work Email" />
     </a>
-    <a href="mailto:yagizpesker35@gmail.com">
-      <img src="https://img.shields.io/badge/Personal-yagizpesker35%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Personal Email" />
+    <a href="mailto:iletisim@yagizpesker.com">
+      <img src="https://img.shields.io/badge/Contact-iletisim%40yagizpesker.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Contact Email" />
     </a>
   </p>
 </div>
